@@ -1,6 +1,6 @@
-# Анализ коммерческих показателей и эффективности ассортимента (Yandex DataLens)
+# Анализ финансовых показетелей и эффективности ассортимента (Yandex DataLens)
 
-🔗 **[Открыть интерактивный дашборд в Yandex DataLens](https://datalens.yandex/1irr6w69zffql?_share_link=public)**
+🔗 **[Открыть дашборд "Анализ финансовых показателей и ассортимента" в Yandex DataLens](https://datalens.yandex/1irr6w69zffql?_share_link=public)**
 
 ![Общий вид дашборда](images/dashboard-main.png)
 
