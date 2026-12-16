@@ -22,7 +22,7 @@
 <details>
 <summary>📄 Посмотреть скриншот вкладки «Документация»</summary>
 
-![Вкладка Документация в Yandex DataLens](dashboard_documetatio.png)
+![Вкладка Документация в Yandex DataLens](dashboard_documentatio.png)
 
 </details>
 
